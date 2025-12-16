@@ -1,0 +1,5 @@
+{
+  "name": "ResuMate AI",
+  "description": "An intelligent resume builder and ATS grader for college students. Generate professional content and get instant feedback on your resume's ATS compatibility.",
+  "requestFramePermissions": []
+}
